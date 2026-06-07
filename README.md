@@ -1,16 +1,26 @@
-## Hi there 👋
+<div align="center">
+  
+# ⚡ Raja Hamza Sikandar
 
-<!--
-**Sikki-Codez/Sikki-Codez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**`CS @ GIKI | Learning Full Stack Dev | Hardware-Software Interfacing`**
 
-Here are some ideas to get you started:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br/>
+
+```cpp
+struct DeveloperProfile {
+    string CurrentLocation;
+    string AcademicStatus;
+    string CurrentLearning;
+    string CoreFocus;
+};
+
+DeveloperProfile GetMyProfile() {
+    return {
+        "Topi, Pakistan",
+        "CS @ GIKI (Class of 2028)",
+        "Full Stack Development",
+        "RISC-V, Digital Logic Design & Systems Programming"
+    };
+}
